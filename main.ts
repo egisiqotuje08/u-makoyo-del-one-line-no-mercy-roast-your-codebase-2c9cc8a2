@@ -4,14 +4,14 @@
 // "success" — the catch block sold 600 people $49 tracking numbers ($29,400)
 // for boxes nobody packed. Revision fixes the gate diagnosis: code-shown flaw
 // instead of explained mechanism, unexpected verb "sold", image twist in the
-// final beat, 132 -> 88 characters.
+// final beat, 132 -> 87 characters.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "catch { return 'success' } sold 600 people $49 tracking numbers for boxes nobody packed.";
+  "Our catch block returns 'success', so 600 people paid $49 to track boxes nobody packed.";
 
-// Gate: UTF-8 text of 1 to 180 characters. This entry is 88 characters / 88 bytes.
-if (ENTRY.length !== 88) {
+// Gate: UTF-8 text of 1 to 180 characters. This entry is 87 characters / 87 bytes.
+if (ENTRY.length !== 87) {
   throw new Error(`entry length drifted: ${ENTRY.length}`);
 }
 
