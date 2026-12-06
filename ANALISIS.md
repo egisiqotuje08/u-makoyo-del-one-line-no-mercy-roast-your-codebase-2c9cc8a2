@@ -55,3 +55,15 @@ No later criterion differs by much more in any pairing (all gaps are one point),
 > Your checkout catches every error and returns 'success', so 600 customers paid $49 each for orders your database has never heard of.
 
 132 characters / 132 bytes — inside the 115–155 byte band, one sentence, no filler. Beats: (1) catches every error, (2) returns 'success', (3) 600 customers paid $49 each for orders the database has never heard of. Anchors: every error, 'success', 600, $49 each, database. Consequence computed: $29,400 taken for orders that were never recorded — the same specificity-plus-revenue class as the field's strongest lines, on a mechanism (exception-swallowing fake success) that the field has not saturated.
+
+## REVISI gate GLM (7 Des 2026) — winner superseded
+
+The winner above failed the GLM rank-1 gate (median-3, 60 valid calls): A win rate 0.833 with 6 big-call losses (lost calm-condor 9), Bavg 12.4 (lost sundalamoon 7.5, fahmi-kurnia 8.0), Cavg 17.5, Swiss median 44, P3W0L 0.569 — GATE FALSE. Diagnosis: explained mechanism + summary-image ending lost on economy and deadpan to calm-condor's person twist (92 chars), sundalamoon's exact-detail function (119 chars), and fahmi's unexpected verb "bribes" (52 chars).
+
+Nine revision candidates were scored 1–5 per judge criterion (full table and ref-by-ref anatomy in BUILD.md §REVISI gate). Finalists: R1 swallowed-error ghost tracking (5/5/5/5/5 = 25), R2 charged-to-track (24), R6 reset-link third owner (24). R1 won both finalist duels at C2. The DELETE-without-WHERE candidate (R3, "promoted Tuesday's backup to oldest employee", 23) was cut before the final: C5 4 (half-beat decode on "oldest employee") plus classic-trope familiarity risk in a 1,027-entry field, while the swallowed-error family is harvest-verified fresh and already beat 5 of 6 A-refs.
+
+### Revision winner
+
+> catch { return 'success' } sold 600 people $49 tracking numbers for boxes nobody packed.
+
+88 characters / 88 bytes, one sentence. Beats: (1) catch returns 'success' — flaw shown as code, (2) sold 600 people $49 tracking numbers — unexpected verb, the tracking number becomes the product, (3) boxes nobody packed — warehouse image twist, not a summary. Anchors: catch/'success', 600, $49, tracking numbers, boxes. Consequence computed: $29,400 taken from 600 people for orders that were never packed. Anatomy vs refs: beats calm-condor at C2/C3 with better economy (88 < 92), sundalamoon at C2 (88 < 119), fahmi at C3 (measurable sting vs no consequence; C1/C2 tie on code-shown flaw and unexpected verb).
